@@ -1,0 +1,2 @@
+frames,fps,p50_ms,p90_ms,p99_ms,frames_with_detections,frames_without_detections,unique_tag_ids
+1916,362.48,2.094,2.965,4.412,1892,24,1

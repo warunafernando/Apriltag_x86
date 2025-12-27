@@ -1,0 +1,183 @@
+# Camera Settings Configuration
+# Format: Each camera has its own section with settings structure and values
+
+[Camera:Arducam: Arducam B0495 (USB3 2.3MP) (/dev/video1)]
+type=Arducam
+
+[Settings:Arducam: Arducam B0495 (USB3 2.3MP) (/dev/video1)]
+settings_count=0
+
+[Values:Arducam: Arducam B0495 (USB3 2.3MP) (/dev/video1)]
+
+[Algorithm:Arducam: Arducam B0495 (USB3 2.3MP) (/dev/video1)]
+adaptive_thresh_block=11
+adaptive_thresh_constant=2
+canny_high=150
+canny_low=50
+clahe_clip=3
+contrast_multiplier=1.5
+corner_refine_max_iter=30
+corner_refine_win_size=5
+critical_angle_degrees=10
+decode_sharpening=0.5
+gamma=1.5
+histogram_equalization=0
+max_line_fit_mse=12
+min_cluster_pixels=4
+min_white_black_diff=4
+nthreads=4
+pattern_border_size=4
+quad_decimate=2
+quad_sigma=0
+refine_edges=1
+tag_max_area=50000
+tag_min_area=500
+
+[Camera:HP Wide Vision HD Camera: HP Wi (/dev/video2)]
+type=V4L2
+
+[Settings:HP Wide Vision HD Camera: HP Wi (/dev/video2)]
+settings_count=0
+
+[Values:HP Wide Vision HD Camera: HP Wi (/dev/video2)]
+
+[Algorithm:HP Wide Vision HD Camera: HP Wi (/dev/video2)]
+adaptive_thresh_block=11
+adaptive_thresh_constant=2
+canny_high=150
+canny_low=50
+clahe_clip=3
+contrast_multiplier=1.5
+corner_refine_max_iter=30
+corner_refine_win_size=5
+critical_angle_degrees=10
+decode_sharpening=0.5
+gamma=1.5
+histogram_equalization=0
+max_line_fit_mse=12
+min_cluster_pixels=4
+min_white_black_diff=4
+nthreads=4
+pattern_border_size=4
+quad_decimate=2
+quad_sigma=0
+refine_edges=1
+tag_max_area=50000
+tag_min_area=500
+
+[Camera:MindVision: HT-SUA134GM-T1V-C]
+type=MindVision
+
+[Settings:MindVision: HT-SUA134GM-T1V-C]
+settings_count=11
+setting_0_name=exposure
+setting_0_display=Exposure
+setting_0_type=0
+setting_0_min=0
+setting_0_max=100
+setting_0_default=50
+setting_0_v4l2_id=
+setting_1_name=analog_gain
+setting_1_display=Analog Gain
+setting_1_type=0
+setting_1_min=5
+setting_1_max=33
+setting_1_default=19
+setting_1_v4l2_id=
+setting_2_name=digital_gain
+setting_2_display=Digital Gain (RGB)
+setting_2_type=0
+setting_2_min=0
+setting_2_max=400
+setting_2_default=200
+setting_2_v4l2_id=
+setting_3_name=gain
+setting_3_display=Gain
+setting_3_type=0
+setting_3_min=0
+setting_3_max=100
+setting_3_default=50
+setting_3_v4l2_id=
+setting_4_name=brightness
+setting_4_display=Brightness
+setting_4_type=0
+setting_4_min=0
+setting_4_max=255
+setting_4_default=128
+setting_4_v4l2_id=
+setting_5_name=contrast
+setting_5_display=Contrast
+setting_5_type=0
+setting_5_min=0
+setting_5_max=200
+setting_5_default=100
+setting_5_v4l2_id=
+setting_6_name=gamma
+setting_6_display=Gamma
+setting_6_type=0
+setting_6_min=0
+setting_6_max=250
+setting_6_default=125
+setting_6_v4l2_id=
+setting_7_name=sharpness
+setting_7_display=Sharpness
+setting_7_type=0
+setting_7_min=0
+setting_7_max=100
+setting_7_default=50
+setting_7_v4l2_id=
+setting_8_name=ae_target
+setting_8_display=AE Target
+setting_8_type=0
+setting_8_min=20
+setting_8_max=160
+setting_8_default=90
+setting_8_v4l2_id=
+setting_9_name=frame_speed
+setting_9_display=Frame Speed
+setting_9_type=0
+setting_9_min=0
+setting_9_max=1
+setting_9_default=0
+setting_9_v4l2_id=
+setting_10_name=mode_index
+setting_10_display=Mode
+setting_10_type=0
+setting_10_min=0
+setting_10_max=1
+setting_10_default=0
+setting_10_v4l2_id=
+
+[Values:MindVision: HT-SUA134GM-T1V-C]
+brightness=232
+contrast=100
+exposure=99
+gain=50
+mode_index=0
+saturation=52
+sharpness=61
+
+[Algorithm:MindVision: HT-SUA134GM-T1V-C]
+adaptive_thresh_block=11
+adaptive_thresh_constant=2
+canny_high=150
+canny_low=50
+clahe_clip=3
+contrast_multiplier=1.5
+corner_refine_max_iter=30
+corner_refine_win_size=5
+critical_angle_degrees=10
+decode_sharpening=0.5
+gamma=1.5
+histogram_equalization=0
+max_line_fit_mse=12
+min_cluster_pixels=4
+min_white_black_diff=4
+nthreads=4
+pattern_border_size=4
+quad_decimate=2
+quad_sigma=0
+refine_edges=1
+tag_max_area=50000
+tag_min_area=500
+
