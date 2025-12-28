@@ -348,3 +348,5 @@ if (!waitForFrameFromQueue(frame, 100)) {
 The dedicated camera capture thread provides a clean, efficient architecture for frame distribution. It maximizes camera FPS utilization while eliminating frame competition between different tabs and algorithms. The implementation is thread-safe, low-latency, and scalable for multiple consumers.
 
 
+
+

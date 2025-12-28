@@ -285,3 +285,5 @@ The camera **hardware can support 40 FPS**, but the **preview timer is limiting 
 The current architecture can support higher FPS, but needs these optimizations.
 
 
+
+

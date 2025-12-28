@@ -538,3 +538,5 @@ The system uses **two distinct architectures**:
 Both use the **same camera instance** but access it differently, allowing flexibility for different use cases.
 
 
+
+
