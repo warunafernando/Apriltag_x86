@@ -1,0 +1,58 @@
+# Build directories
+build/
+Tools/build/
+**/build/
+**/CMakeFiles/
+**/*.o
+**/*.so
+**/*.a
+**/*.dylib
+**/*.dll
+
+# Binaries
+**/bin/*.exe
+**/bin/*.out
+Tools/build/bin/
+
+# Output files
+output/
+docs/images/pattern_visualizations/
+*.avi
+*.mp4
+*.mov
+*.png
+*.jpg
+*.jpeg
+!src/apriltags_cuda/data/*.jpg
+!src/apriltags_cuda/res/*.png
+!src/apriltags_cuda/doc/figures/*.png
+
+# Input files (symlinks)
+input/*.avi
+input/*.mp4
+
+# Log files
+*.log
+Camera/log/
+**/log/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+
